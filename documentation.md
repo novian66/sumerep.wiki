@@ -1,6 +1,4 @@
-Berikut adalah contoh outline untuk dokumentasi aplikasi berbasis web. Pastikan untuk menyesuaikan dengan kebutuhan spesifik aplikasi Anda.
-
-# Dokumentasi Aplikasi Berbasis Web
+# Dokumentasi Aplikasi Sumerep (Student Medical Reports)
 
 ## I. Pendahuluan
    A. Latar Belakang
