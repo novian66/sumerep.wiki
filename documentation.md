@@ -1,7 +1,7 @@
 # Dokumentasi Aplikasi Sumerep (Student Medical Reports)
 
 ## I. Pendahuluan
-   A. Latar Belakang
+   *A. Latar Belakang
       1. Deskripsi singkat tentang aplikasi
       2. Tujuan pembuatan aplikasi
    B. Ruang Lingkup
@@ -77,5 +77,3 @@
    A. Dokumentasi Eksternal
    B. Sumber Daya Online
    C. Tim Pengembang
-
-Dengan mengikuti outline ini, Anda dapat menyusun dokumentasi aplikasi berbasis web secara komprehensif dan terstruktur. Pastikan untuk menggantikan setiap bagian dengan informasi yang relevan untuk aplikasi Anda.
